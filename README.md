@@ -1,18 +1,5 @@
 
-Hi My name is Avishkar Mahalingpure
-====================
-
-fullstack Web Developer and Mobile app developer
---------------------------------------
-Computer Science Masters Student at University Of Strathclyde
-
-**Experience** : 
-
-I have internship experiences in full stack web developement
-
-**Currently Learning** :
-
-I am currently doing my masters from University Of Strathclyde in Advanced Computer Science, I am mostly focused on devloping software applications be it on mobile or on the web. If you wanna collaborate on any projects you can send me an email on avimahalingpure10@gmail.com 
+Hi My name is Avi
 
 **Tech Stack I use** :
 
@@ -30,9 +17,9 @@ Java
 Javascript
 Typescript
 Python
+Go
 
-
-contact me : avimahalingpure10@gmail.com 
+contact : avi0x@icloud.com
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=Spikree&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
